@@ -1,5 +1,3 @@
-#Gerência de Requisitos
-
 ##1	Motivação e Propósito do Sistema 
 escrever os motivos, necessidades e benefícios do projeto.
 
