@@ -1,5 +1,12 @@
+##Sobre a Gestão de Requisitos
+O propósito do processo Gerência de Requisitos é gerenciar os requisitos do produto e dos componentes do produto do projeto e identificar inconsistências entre os requisitos, os planos do projeto e os produtos de trabalho do projeto.
+
 ##1	Motivação e Propósito do Sistema 
-escrever os motivos, necessidades e benefícios do projeto.
+O setor pedagógico do curso de Sistemas de Informação do IFES (Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo), assim como outros setores do Campus, utiliza o sistema acadêmico Q-Acadêmico para acompanhamento dos dados dos alunos. O setor pedagógico necessita frequentemente gerar relatórios sobre os perfis dos alunos, mas o sistema, que é desenvolvido pela empresa Qualidata, não gera esses relatórios automaticamente. O setor consegue somente exportar dados dos alunos em formato CSV (separado por virgulas). A partir desses dados, o setor prepara manipula os dados, os coloca em planilhas e gera gráficos para analise e acompanhamento pedagógico dos alunos.
+
+Os integrantes desse projeto então perceberam que seria possível desenvolver sistema que importasse esses dados exportados do sistema Q-Acadêmico e gerasse os relatórios necessários automaticamente. Os relatórios poderiam contribuir para encontrar padrões nos dados e gerar informações que auxiliem o setor pedagógico a planejar e executar politicas de acompanhamento que podem até evitar evasão de alunos do curso.
+
+O sistema também poderia ser utilizado pelo Coordenador do curso e setores pedagógicos de outros cursos.
 
 ##2	Personas
 descrever os personas de tal forma que descreva as necessidades do usuário pelo sistema.
