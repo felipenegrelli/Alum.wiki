@@ -12,7 +12,7 @@ Trabalho desenvolvido durante as disciplinas de:
 ## Sumário
 
 
-[1. Gestão de Requisitos](https://github.com/felipenegrelli/Alum/wiki/Ger%C3%AAncia-de-Requisitos)
+[1. Gestão de Requisitos](https://github.com/felipenegrelli/Alum/wiki/1.-Ger%C3%AAncia-de-Requisitos)
 
 [2. Desenvolvimento do Sistema](https://github.com/felipenegrelli/Alum/wiki/Desenvolvimento-do-Sistema)
 
