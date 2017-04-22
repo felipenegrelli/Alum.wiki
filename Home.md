@@ -20,6 +20,6 @@ Trabalho desenvolvido durante as disciplinas de:
 
 [4. Gestão de Projetos](https://github.com/felipenegrelli/Alum/wiki/Gest%C3%A3o-de-Projetos)
 
-[5. Gestão de Qualidade](https://github.com/felipenegrelli/Alum/wiki/Ger%C3%AAncia-de-Qualidade)
+[5. Gestão de Qualidade](https://github.com/felipenegrelli/Alum/wiki/5.-Ger%C3%AAncia-de-Qualidade)
 
 [6. Diário de Bordo](https://github.com/felipenegrelli/Alum/wiki/Di%C3%A1rio-de-Bordo)
